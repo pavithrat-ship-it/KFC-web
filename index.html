@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>KFC Home</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h2>🍗KFC</h2>
+</div>
+
+<nav>
+<a href="/">Home</a>
+<a href="/menu">Menu</a>
+<a href="/cart">Cart</a>
+<a href="/admin">Admin</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1 class="pavi">Welcome to KFC</h1>
+<p>Finger Lickin' Good Chicken</p>
+<a href="/menu"><button class="btn">Order Now</button></a>
+</section>
+
+<div class="container">
+<h2>Why Choose KFC?</h2>
+
+<p>
+KFC is one of the world's most loved fast food brands.  
+Enjoy crispy fried chicken, delicious burgers, spicy wings and more.
+</p>
+
+<h2>Popular Items</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/friedchicken.jpeg') }}">
+<h3>Fried Chicken</h3>
+<p>Hot & Crispy Chicken</p>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/zingerburger.png') }}">
+<h3>Zinger Burger</h3>
+<p>Spicy Chicken Burger</p>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/Wings.jpg') }}">
+<h3>Chicken Wings</h3>
+<p>Crunchy & Juicy Wings</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 KFC Website | Designed by Pavi</p>
+</footer>
+
+</body>
+</html>

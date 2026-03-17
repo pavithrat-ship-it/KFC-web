@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>KFC Menu</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>
+<h2>KFC Menu</h2>
+
+<nav>
+<a href="/">Home</a>
+<a href="/menu">Menu</a>
+<a href="/cart">Cart</a>
+</nav>
+</header>
+
+<div class="container">
+
+<h1>Our Menu</h1>
+
+<div class="menu-grid">
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/chicken.jpg') }}">
+<h3>Hot & Crispy Chicken</h3>
+<p>₹199</p>
+<a href="/add_to_cart/1">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/burger.jpeg') }}">
+<h3>Zinger Burger</h3>
+<p>₹149</p>
+<a href="/add_to_cart/2">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/wings.jpg') }}">
+<h3>Chicken Wings</h3>
+<p>₹129</p>
+<a href="/add_to_cart/3">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">    
+    <img src="{{ url_for('static', filename='image/poipcorn.jpeg') }}">
+<h3>Chicken Popcorn</h3>
+<p>₹99</p>
+<a href="/add_to_cart/4">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/bucket.jpg') }}">
+<h3>Chicken Bucket</h3>
+<p>₹399</p>
+<a href="/add_to_cart/5">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/wrap.jpg') }}">
+<h3>Chicken Wrap</h3>
+<p>₹179</p>
+<a href="/add_to_cart/6">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/spicywings.jpg') }}">
+<h3>Spicy Wings</h3>
+<p>₹139</p>
+<a href="/add_to_cart/7">
+<button>Add to Cart</button>
+</a>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='image/Fries.jpeg') }}">
+<h3>French Fries</h3>
+<p>₹89</p>
+<a href="/add_to_cart/8">
+<button>Add to Cart</button>
+</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Admin Panel</title>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<h1>ADMIN PANEL</h1>
+
+<h2>Add New Item</h2>
+
+<form action="/add" method="post">
+
+Name<br>
+<input type="text" name="name">
+
+<br><br>
+
+Price<br>
+<input type="number" name="price">
+
+<br><br>
+
+Image Name (example: burger.jpg)<br>
+<input type="text" name="image">
+
+<br><br>
+
+<button>Add Item</button>
+
+</form>
+
+<hr>
+
+<h2>Menu Items</h2>
+
+<table border="1">
+
+<tr>
+<th>Name</th>
+<th>Price</th>
+<th>Image</th>
+<th>Action</th>
+</tr>
+
+{% for item in menu %}
+
+<tr>
+
+<td>{{item.name}}</td>
+
+<td>{{item.price}}</td>
+
+<td>{{item.image}}</td>
+
+<td>
+
+<a href="/edit/{{item.id}}">Edit</a>
+
+<a href="/delete/{{item.id}}">Delete</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+
+</html>
